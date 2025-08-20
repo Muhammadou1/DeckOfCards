@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeckOfCards", "DeckOfCards\DeckOfCards.csproj", "{BA5A02A7-ACCC-45CC-99E0-0EA30A03BD15}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA5A02A7-ACCC-45CC-99E0-0EA30A03BD15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA5A02A7-ACCC-45CC-99E0-0EA30A03BD15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA5A02A7-ACCC-45CC-99E0-0EA30A03BD15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA5A02A7-ACCC-45CC-99E0-0EA30A03BD15}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2E53A21A-FE73-4BCF-83FA-7B69A4313586}
+	EndGlobalSection
+EndGlobal
